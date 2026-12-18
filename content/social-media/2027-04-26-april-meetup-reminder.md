@@ -1,0 +1,13 @@
+---
+title: April meetup reminder
+date: 2027-04-26
+end_date: 
+time: 10:00 AM
+location: 
+channel: Facebook, Newsletter
+owner: Unassigned
+status: Planned
+link:
+placeholder: true
+---
+Reminder for the monthly meetup on Wednesday.

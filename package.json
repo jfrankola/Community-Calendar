@@ -1,0 +1,13 @@
+{
+  "name": "community-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Six-month community calendar for events, social media posts and promotions.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "preview": "node scripts/build.js && npx --yes serve dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

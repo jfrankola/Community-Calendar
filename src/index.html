@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community Calendar</title>
+  <meta name="description" content="Six-month calendar of community events, social media posts and promotions.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <img src="favicon.svg" alt="" width="44" height="44">
+        <div>
+          <h1 id="site-title">Community Calendar</h1>
+          <p id="site-subtitle" class="subtitle"></p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-ghost" id="subscribe" href="calendar.ics" download>Add to my calendar</a>
+      </div>
+    </div>
+    <nav class="overview" id="overview" aria-label="Months"></nav>
+  </header>
+
+  <div id="placeholder-banner" class="banner" hidden></div>
+
+  <main class="wrap">
+    <section class="toolbar" aria-label="Calendar controls">
+      <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+      <div class="toolbar-right">
+        <label class="search">
+          <span class="visually-hidden">Search</span>
+          <input type="search" id="search" placeholder="Search titles, owners, channels" autocomplete="off">
+        </label>
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" data-view="month" aria-pressed="true">Month</button>
+          <button type="button" data-view="list" aria-pressed="false">List</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="month-view" aria-live="polite">
+      <div class="month-head">
+        <button type="button" class="icon-btn" id="prev" aria-label="Previous month">&#8249;</button>
+        <h2 id="month-title"></h2>
+        <button type="button" class="icon-btn" id="next" aria-label="Next month">&#8250;</button>
+      </div>
+      <div class="grid-head" aria-hidden="true">
+        <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="list-view" hidden aria-live="polite"></section>
+
+    <p class="empty" id="error" hidden></p>
+  </main>
+
+  <footer class="footer">
+    <p>To add or change an item, edit the files in the <code>content</code> folder on GitHub. The site updates in about a minute.</p>
+    <p id="built-at"></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="detail-card">
+      <button type="button" class="icon-btn close" id="detail-close" aria-label="Close">&times;</button>
+      <div id="detail-body"></div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

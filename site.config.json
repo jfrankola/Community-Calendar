@@ -1,0 +1,12 @@
+{
+  "title": "Community Calendar",
+  "subtitle": "Events, social media and promotions, January to June 2027",
+  "start": "2027-01",
+  "months": 6,
+  "categories": [
+    { "id": "events-community", "label": "Events & Community", "color": "#2F6FDB" },
+    { "id": "social-media", "label": "Social Media", "color": "#1FA4C9" },
+    { "id": "promotions", "label": "Promotions", "color": "#E3A21A" }
+  ],
+  "statuses": ["Idea", "Planned", "In progress", "Scheduled", "Done", "Cancelled"]
+}
